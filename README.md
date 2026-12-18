@@ -20,7 +20,7 @@ User documentation can be found on the [plugin's WordPress.org page](https://wor
 
 Please use the [WordPress support forum](https://wordpress.org/support/plugin/lcp-ajax-pagination/)
 for **user support** and any **questions about how to use the plugin**.
-[Github issues](https://github.com/klemens-st/lcp-ajax-pagination/issues) should only be used for **bug reports**,
+[Github issues](https://github.com/klemens-starybrat/lcp-ajax-pagination/issues) should only be used for **bug reports**,
 **feature requests** and other code-related topics.
 
 ## Getting Started
@@ -63,7 +63,7 @@ Automated tests have not been added yet. I am planning to add PHPCS and PHPUnit.
 
 ## Versioning
 
-I use [SemVer](http://semver.org/) for versioning. For the versions available, see the [releases on this repository](https://github.com/klemens-st/lcp-ajax-pagination/releases).
+I use [SemVer](http://semver.org/) for versioning. For the versions available, see the [releases on this repository](https://github.com/klemens-starybrat/lcp-ajax-pagination/releases).
 
 ## License
 
